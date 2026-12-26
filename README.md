@@ -5,6 +5,6 @@
 
 # Pedro Henrique
 
-Full stack developer at [Hortti](https://institucional.hortti.com/), building the digital infrastructure of Brazil's wholesale produce markets. I work with React, TypeScript, NestJS and PostgreSQL, from the database model to the interface.
+Software engineer at [Hortti](https://institucional.hortti.com/), building the digital infrastructure of Brazil's wholesale produce markets.
 
 [Portfolio](https://www.pedrohenriquebs.com.br) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-23418b213/) · [Email](mailto:pedrohenriqueb366@gmail.com)
