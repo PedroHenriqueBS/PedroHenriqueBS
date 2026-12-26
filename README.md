@@ -1,15 +1,10 @@
-## Hey, I'm Pedro Henrique
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Pixel drawing of Morro Itacolomi and the Gravataí river, in southern Brazil" width="100%">
+</picture>
 
-Software Engineer passionate about building modern web platforms, backend architecture, and AI-driven applications. Currently pursuing a degree in Software Engineering, combining academic foundations with hands-on experience in JavaScript, TypeScript, Node.js and React — with a strong focus on performance, scalability, and developer experience.
+# Pedro Henrique
 
-#### About me
+Full stack developer at [Hortti](https://institucional.hortti.com/), building the digital infrastructure of Brazil's wholesale produce markets. I work with React, TypeScript, NestJS and PostgreSQL, from the database model to the interface.
 
-- Software Engineer at [@hortti](https://institucional.hortti.com/)
-- Building personal projects and exploring new technologies
-- Continuous learner
-
-#### Connect with me
-
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-henrique-23418b213/)
-- [![Email](https://img.shields.io/badge/Email-pedrohenriqueb366@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pedrohenriqueb366@gmail)
-
+[Portfolio](https://www.pedrohenriquebs.com.br) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-23418b213/) · [Email](mailto:pedrohenriqueb366@gmail.com)
